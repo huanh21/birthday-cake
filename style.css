@@ -1,0 +1,123 @@
+body{
+font-family:sans-serif;
+margin:0;
+background:#ffeef5;
+text-align:center;
+overflow:hidden;
+}
+
+/* decor background */
+
+.decor{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url("decor.png") no-repeat center top;
+background-size:300px;
+opacity:0.4;
+z-index:0;
+}
+
+.slide{
+display:none;
+height:100vh;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+position:relative;
+z-index:2;
+}
+
+.active{
+display:flex;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+width:320px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:#ff7aa8;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.icons span{
+font-size:30px;
+margin:10px;
+cursor:pointer;
+transition:all 0.25s ease;
+display:inline-block;
+padding:8px;
+border-radius:12px;
+}
+
+.icons span:hover{
+transform:scale(1.2);
+}
+
+.icons span.selected{
+transform:scale(1.45);
+background:#ffe6f0;
+box-shadow:0 0 12px rgba(255,120,180,0.7);
+}
+
+
+.cake-area{
+position:relative;
+margin-top:40px;
+}
+
+.cake{
+width:220px;
+}
+
+/* cake shake */
+
+.shake{
+animation:shake 2s infinite;
+}
+
+@keyframes shake{
+0%{transform:rotate(0)}
+25%{transform:rotate(2deg)}
+50%{transform:rotate(-2deg)}
+75%{transform:rotate(2deg)}
+100%{transform:rotate(0)}
+}
+
+/* confetti */
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall linear forwards;
+z-index:3;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh) rotate(720deg);
+}
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+
+<meta charset="UTF-8">
+<title>Birthday Cake</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script>
+
+const firebaseConfig = {
+apiKey: "AIzaSyBDFf7i2ZDxkMUF_gnz52kng8YBiKYKr4o",
+authDomain: "birthday-web-5406f.firebaseapp.com",
+projectId: "birthday-web-5406f",
+storageBucket: "birthday-web-5406f.firebasestorage.app",
+messagingSenderId: "617873827085",
+appId: "1:617873827085:web:e2fbc972c7195fe0477c44"
+};
+
+firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+</script>
+
+</head>
+
+<body>
+
+<div class="decor"></div>
+
+<!-- SLIDE 1 -->
+
+<div class="slide active" id="slide1">
+
+<div class="box">
+
+<h2>Hãy để lại lời chúc cho tui</h2>
+
+<input type="text" id="nameInput" placeholder="Tên của bạn">
+
+<button onclick="nextSlide()">Tiếp tục</button>
+
+</div>
+
+<div class="cake-area">
+<img src="cake.png" class="cake">
+</div>
+
+</div>
+
+
+<!-- SLIDE 2 -->
+
+<div class="slide" id="slide2">
+
+<div class="box">
+
+<h2>Để lại lời chúc của bạn</h2>
+
+<h3>Chọn icon của bạn</h3>
+
+<div class="icons">
+
+<span onclick="selectIcon(this)">⭐</span>
+<span onclick="selectIcon(this)">💖</span>
+<span onclick="selectIcon(this)">🌸</span>
+<span onclick="selectIcon(this)">🎀</span>
+
+</div>
+
+<textarea
+id="wishInput"
+maxlength="1000"
+placeholder="viết lời chúc của bạn tại đây"></textarea>
+
+<button onclick="sendWish()">Gửi lời chúc</button>
+
+</div>
+
+</div>
+
+
+<!-- SLIDE 3 -->
+
+<div class="slide" id="slide3">
+
+<div class="box">
+
+<h1>THANK YOU!!</h1>
+
+<p>
+Cảm ơn bạn vì đã để lại lời chúc.
+Mong rằng chúng mình sẽ cùng đi thật lâu lâu nữa nhé!!
+</p>
+
+<button onclick="showCake()">Xem bánh 🎂</button>
+
+</div>
+
+</div>
+
+
+<!-- SLIDE 4 -->
+
+<div class="slide" id="slide4">
+
+<h2>Bánh sinh nhật của Huyen Anh 🎂</h2>
+
+<div class="cake-area">
+
+<img src="cake.png" class="cake shake">
+
+<script src="script.js"></script>
+</body>
+</html>
