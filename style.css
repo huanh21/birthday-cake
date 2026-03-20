@@ -121,3 +121,26 @@ to{
 transform:translateY(100vh) rotate(720deg);
 }
 }
+
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 24px;
+  }
+
+  textarea {
+    width: 90%;
+    height: 120px;
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+
+  .cake {
+    transform: scale(0.8);
+  }
+
+}
